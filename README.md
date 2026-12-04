@@ -10,13 +10,7 @@ A learning-focused project designed for players who need an **easy-to-use** and 
 
 ---
 
-## 📸 Screenshots---
-
-<div align="center">
-
-Feito por [@hgiulliano](https://github.com/hgiulliano)
-
-</div>
+## 📸 Screenshots 
 
 
 <p align="center">
